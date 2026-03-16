@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee01897717de3b54daef7896c465b135, type: 3}
+  m_Name: AssaultRifle
+  m_EditorClassIdentifier: 
+  itemName: Assault Rifle
+  icon: {fileID: 21300000, guid: 348da82fc3fa35c48ab13469850a1f93, type: 3}
+  itemType: 0
+  weightPerUnit: 5
+  ammoType: 0
+  maxStackSize: 1
+  requiredAmmoType: 2
+  damage: 20
+  armorSlot: 0
+  protection: 0

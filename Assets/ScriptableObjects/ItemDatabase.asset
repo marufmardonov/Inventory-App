@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cef34d9d1cdf7944393968a3604c76a6, type: 3}
+  m_Name: ItemDatabase
+  m_EditorClassIdentifier: 
+  allItems:
+  - {fileID: 11400000, guid: 88f9ac8e9c0a82c45ac10fb82940eabe, type: 2}
+  - {fileID: 11400000, guid: e24327ba1bd52ae4a81537902f51e943, type: 2}
+  - {fileID: 11400000, guid: b24800a9086c6514ebc43e705453916e, type: 2}
+  - {fileID: 11400000, guid: 96ab98b579bf3534bb558cacc69694e8, type: 2}
+  - {fileID: 11400000, guid: 5017e1d370c10454d8f10fd6ac962e67, type: 2}
+  - {fileID: 11400000, guid: 973c9686149f0c84b84fc3773eb2648f, type: 2}
+  - {fileID: 11400000, guid: 3d3be1eccfa22ee41a2a720486996f29, type: 2}
+  - {fileID: 11400000, guid: 1a8df33f694afb44d922fceb791080b0, type: 2}
+  weapons:
+  - {fileID: 11400000, guid: b24800a9086c6514ebc43e705453916e, type: 2}
+  - {fileID: 11400000, guid: 96ab98b579bf3534bb558cacc69694e8, type: 2}
+  ammoItems:
+  - {fileID: 11400000, guid: 88f9ac8e9c0a82c45ac10fb82940eabe, type: 2}
+  - {fileID: 11400000, guid: e24327ba1bd52ae4a81537902f51e943, type: 2}
+  addableItems:
+  - {fileID: 11400000, guid: b24800a9086c6514ebc43e705453916e, type: 2}
+  - {fileID: 11400000, guid: 96ab98b579bf3534bb558cacc69694e8, type: 2}
+  - {fileID: 11400000, guid: 5017e1d370c10454d8f10fd6ac962e67, type: 2}
+  - {fileID: 11400000, guid: 973c9686149f0c84b84fc3773eb2648f, type: 2}
+  - {fileID: 11400000, guid: 3d3be1eccfa22ee41a2a720486996f29, type: 2}
+  - {fileID: 11400000, guid: 1a8df33f694afb44d922fceb791080b0, type: 2}
